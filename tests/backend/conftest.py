@@ -21,6 +21,19 @@ def client():
         yield test_client
 
 
+@pytest.fixture(autouse=True)
+def reset_restocking_orders():
+    """Clear submitted restocking orders so tests don't see each other's orders.
+
+    Orders live in a module-level list in main.py (no database), so state would
+    otherwise leak between tests.
+    """
+    import main
+    main.restocking_orders.clear()
+    yield
+    main.restocking_orders.clear()
+
+
 @pytest.fixture
 def sample_inventory_item():
     """Sample inventory item for testing."""
