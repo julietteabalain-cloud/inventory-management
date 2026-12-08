@@ -64,7 +64,7 @@
                 </td>
                 <td>
                   <span :style="{ color: item.days_delayed > 7 ? '#ef4444' : '#f59e0b' }">
-                    {{ item.days_delayed }} days
+                    {{ item.days_delayed === 1 ? '1 day' : item.days_delayed + ' days' }}
                   </span>
                 </td>
                 <td>

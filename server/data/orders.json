@@ -13,7 +13,7 @@
     ],
     "status": "Delivered",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-01-08T10:19:00",
     "expected_delivery": "2025-01-21T10:19:00",
     "total_value": 87799.5,
@@ -289,7 +289,7 @@
     ],
     "status": "Delivered",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-02-07T08:30:00",
     "expected_delivery": "2025-02-16T08:30:00",
     "total_value": 20687.5,
@@ -554,7 +554,7 @@
     ],
     "status": "Delivered",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-03-17T11:29:00",
     "expected_delivery": "2025-03-31T11:29:00",
     "total_value": 437793.0,
@@ -606,7 +606,7 @@
     ],
     "status": "Delivered",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-03-22T10:22:00",
     "expected_delivery": "2025-03-31T10:22:00",
     "total_value": 9673.95,
@@ -720,7 +720,7 @@
     ],
     "status": "Delivered",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-03-01T11:58:00",
     "expected_delivery": "2025-03-15T11:58:00",
     "total_value": 75512.0,
@@ -766,7 +766,7 @@
     ],
     "status": "Delivered",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-04-26T17:02:00",
     "expected_delivery": "2025-05-06T17:02:00",
     "total_value": 4258.5,
@@ -798,7 +798,7 @@
     ],
     "status": "Delivered",
     "warehouse": "San Francisco",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-04-22T16:06:00",
     "expected_delivery": "2025-05-05T16:06:00",
     "total_value": 99114.25,
@@ -896,7 +896,7 @@
     ],
     "status": "Delivered",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-04-12T14:35:00",
     "expected_delivery": "2025-04-19T14:35:00",
     "total_value": 8873.01,
@@ -1179,7 +1179,7 @@
     ],
     "status": "Delivered",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-05-05T09:42:00",
     "expected_delivery": "2025-05-12T09:42:00",
     "total_value": 1415.25,
@@ -1619,7 +1619,7 @@
     ],
     "status": "Shipped",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-07-21T17:26:00",
     "expected_delivery": "2025-07-31T17:26:00",
     "total_value": 118875.0
@@ -1946,7 +1946,7 @@
     ],
     "status": "Shipped",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-09-13T09:30:00",
     "expected_delivery": "2025-09-21T09:30:00",
     "total_value": 131259.46
@@ -2048,7 +2048,7 @@
     ],
     "status": "Delivered",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-09-14T08:43:00",
     "expected_delivery": "2025-09-27T08:43:00",
     "total_value": 25500.0,
@@ -2485,7 +2485,7 @@
     ],
     "status": "Processing",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-11-12T13:54:00",
     "expected_delivery": "2025-11-20T13:54:00",
     "total_value": 36605.5
@@ -2598,7 +2598,7 @@
     ],
     "status": "Processing",
     "warehouse": "San Francisco",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-11-23T15:29:00",
     "expected_delivery": "2025-11-30T15:29:00",
     "total_value": 16387.5
@@ -2623,7 +2623,7 @@
     ],
     "status": "Backordered",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-11-03T16:43:00",
     "expected_delivery": "2025-11-10T16:43:00",
     "total_value": 141509.0
@@ -2861,8 +2861,8 @@
     "actual_delivery": "2025-12-23T17:39:00"
   },
   {
-    "id": "201",
-    "order_number": "ORD-2025-0201",
+    "id": "116",
+    "order_number": "ORD-2025-0116",
     "customer": "PowerTech Solutions",
     "items": [
       {
@@ -2881,8 +2881,8 @@
     "actual_delivery": "2025-02-24T09:30:00"
   },
   {
-    "id": "202",
-    "order_number": "ORD-2025-0202",
+    "id": "117",
+    "order_number": "ORD-2025-0117",
     "customer": "Industrial Automation Inc",
     "items": [
       {
@@ -2907,13 +2907,13 @@
     "actual_delivery": "2025-03-17T14:20:00"
   },
   {
-    "id": "203",
-    "order_number": "ORD-2025-0203",
+    "id": "118",
+    "order_number": "ORD-2025-0118",
     "customer": "TechnoLabs Corp",
     "items": [
       {
         "sku": "PSU-504",
-        "name": "Dual Output \u00b115V Power Supply",
+        "name": "Dual Output ±15V Power Supply",
         "quantity": 95,
         "unit_price": 38.25
       }
@@ -2927,8 +2927,8 @@
     "actual_delivery": null
   },
   {
-    "id": "204",
-    "order_number": "ORD-2025-0204",
+    "id": "119",
+    "order_number": "ORD-2025-0119",
     "customer": "DataCenter Dynamics",
     "items": [
       {
@@ -2953,8 +2953,8 @@
     "actual_delivery": "2025-05-29T08:15:00"
   },
   {
-    "id": "205",
-    "order_number": "ORD-2025-0205",
+    "id": "120",
+    "order_number": "ORD-2025-0120",
     "customer": "Electronics Warehouse",
     "items": [
       {
@@ -2973,8 +2973,8 @@
     "actual_delivery": null
   },
   {
-    "id": "206",
-    "order_number": "ORD-2025-0206",
+    "id": "121",
+    "order_number": "ORD-2025-0121",
     "customer": "Network Infrastructure Ltd",
     "items": [
       {
@@ -2999,8 +2999,8 @@
     "actual_delivery": "2025-07-31T10:00:00"
   },
   {
-    "id": "207",
-    "order_number": "ORD-2025-0207",
+    "id": "122",
+    "order_number": "ORD-2025-0122",
     "customer": "Smart Systems Corp",
     "items": [
       {
@@ -3019,8 +3019,8 @@
     "actual_delivery": "2025-08-14T13:45:00"
   },
   {
-    "id": "208",
-    "order_number": "ORD-2025-0208",
+    "id": "123",
+    "order_number": "ORD-2025-0123",
     "customer": "Manufacturing Solutions Inc",
     "items": [
       {
@@ -3045,13 +3045,13 @@
     "actual_delivery": null
   },
   {
-    "id": "209",
-    "order_number": "ORD-2025-0209",
+    "id": "124",
+    "order_number": "ORD-2025-0124",
     "customer": "Global Tech Distributors",
     "items": [
       {
         "sku": "PSU-504",
-        "name": "Dual Output \u00b115V Power Supply",
+        "name": "Dual Output ±15V Power Supply",
         "quantity": 110,
         "unit_price": 38.25
       },
@@ -3071,8 +3071,8 @@
     "actual_delivery": "2025-10-23T15:10:00"
   },
   {
-    "id": "210",
-    "order_number": "ORD-2025-0210",
+    "id": "125",
+    "order_number": "ORD-2025-0125",
     "customer": "Advanced Electronics Systems",
     "items": [
       {
@@ -3104,7 +3104,7 @@
     ],
     "status": "Delivered",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-01-09T10:19:00",
     "expected_delivery": "2025-01-22T10:19:00",
     "total_value": 91916.5,
@@ -3380,7 +3380,7 @@
     ],
     "status": "Delivered",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-02-10T08:30:00",
     "expected_delivery": "2025-02-19T08:30:00",
     "total_value": 19091.0,
@@ -3645,7 +3645,7 @@
     ],
     "status": "Delivered",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-03-16T11:29:00",
     "expected_delivery": "2025-03-30T11:29:00",
     "total_value": 410089.5,
@@ -3697,7 +3697,7 @@
     ],
     "status": "Delivered",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-03-23T10:22:00",
     "expected_delivery": "2025-04-01T10:22:00",
     "total_value": 10473.45,
@@ -3811,7 +3811,7 @@
     ],
     "status": "Delivered",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-02-25T11:58:00",
     "expected_delivery": "2025-03-11T11:58:00",
     "total_value": 80015.5,
@@ -3857,7 +3857,7 @@
     ],
     "status": "Delivered",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-04-23T17:02:00",
     "expected_delivery": "2025-05-03T17:02:00",
     "total_value": 5040.5,
@@ -3889,7 +3889,7 @@
     ],
     "status": "Delivered",
     "warehouse": "San Francisco",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-04-25T16:06:00",
     "expected_delivery": "2025-05-08T16:06:00",
     "total_value": 83907.75,
@@ -3987,7 +3987,7 @@
     ],
     "status": "Delivered",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-04-12T14:35:00",
     "expected_delivery": "2025-04-19T14:35:00",
     "total_value": 8407.35,
@@ -4270,7 +4270,7 @@
     ],
     "status": "Delivered",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-05-09T09:42:00",
     "expected_delivery": "2025-05-16T09:42:00",
     "total_value": 1504.5,
@@ -4710,7 +4710,7 @@
     ],
     "status": "Shipped",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-07-25T17:26:00",
     "expected_delivery": "2025-08-04T17:26:00",
     "total_value": 104750.0
@@ -5037,7 +5037,7 @@
     ],
     "status": "Shipped",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-09-09T09:30:00",
     "expected_delivery": "2025-09-17T09:30:00",
     "total_value": 147090.44
@@ -5139,7 +5139,7 @@
     ],
     "status": "Delivered",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-09-18T08:43:00",
     "expected_delivery": "2025-10-01T08:43:00",
     "total_value": 21750.0,
@@ -5576,7 +5576,7 @@
     ],
     "status": "Processing",
     "warehouse": "London",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-11-17T13:54:00",
     "expected_delivery": "2025-11-25T13:54:00",
     "total_value": 43855.0
@@ -5689,7 +5689,7 @@
     ],
     "status": "Processing",
     "warehouse": "San Francisco",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-11-24T15:29:00",
     "expected_delivery": "2025-12-01T15:29:00",
     "total_value": 14906.25
@@ -5714,7 +5714,7 @@
     ],
     "status": "Backordered",
     "warehouse": "Tokyo",
-    "category": "Sensors",
+    "category": "Mechanical Parts",
     "order_date": "2025-11-06T16:43:00",
     "expected_delivery": "2025-11-13T16:43:00",
     "total_value": 123574.0
@@ -6004,7 +6004,7 @@
     "items": [
       {
         "sku": "PSU-504",
-        "name": "Dual Output \u00b115V Power Supply",
+        "name": "Dual Output ±15V Power Supply",
         "quantity": 112,
         "unit_price": 38.25
       }
@@ -6142,7 +6142,7 @@
     "items": [
       {
         "sku": "PSU-504",
-        "name": "Dual Output \u00b115V Power Supply",
+        "name": "Dual Output ±15V Power Supply",
         "quantity": 111,
         "unit_price": 38.25
       },

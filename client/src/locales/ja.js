@@ -6,6 +6,8 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
+    reports: 'レポート',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -55,7 +57,10 @@ export default {
       daysDelayed: '遅延日数',
       priority: '優先度',
       unitsShort: '単位不足',
-      days: '日'
+      day: '日',
+      days: '日',
+      createPO: '発注書を作成',
+      viewPO: '発注書を表示'
     },
     topProducts: {
       title: '収益別トップ製品',
@@ -106,6 +111,23 @@ export default {
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
+    submittedOrders: {
+      title: '発注済みの注文',
+      empty: '発注済みの補充注文はまだありません。',
+      loadFailed: '発注済み注文の読み込みに失敗しました。',
+      orderId: '注文ID',
+      items: '品目',
+      orderDate: '注文日',
+      leadTime: 'リードタイム',
+      expectedDelivery: '納品予定日',
+      total: '合計',
+      supplier: '仕入先',
+      unitCost: '単価',
+      lineLeadTime: 'リードタイム'
+    },
+    // Japanese has no plural: singular and plural are identical
+    leadTimeDay: '{days}日',
+    leadTimeDays: '{days}日',
     totalOrders: '総注文数',
     totalRevenue: '総収益',
     avgOrderValue: '平均注文額',
@@ -126,6 +148,43 @@ export default {
       status: 'ステータス',
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '需要予測に基づく推奨発注を予算内で提案します',
+    budget: '予算',
+    selectedTotal: '選択合計',
+    remaining: '残り予算',
+    budgetSlider: '補充発注の予算',
+    loadFailed: '補充データの読み込みに失敗しました。',
+    empty: 'この予算で補充できる品目がないか、需要ギャップのある品目がありません。',
+    placeOrder: '発注する',
+    submitting: '送信中...',
+    overBudget: '選択した品目が予算を超えています。数量を減らすか予算を増やしてください。',
+    orderSuccess: '注文{id}を送信しました。リードタイム: {days}日、納品予定日: {date}。',
+    orderSuccessOneDay: '注文{id}を送信しました。リードタイム: {days}日、納品予定日: {date}。',
+    orderFailed: '発注に失敗しました。',
+    viewOrders: '発注済みの注文を表示',
+    selectedCount: '{count}件選択中',
+    table: {
+      select: '選択',
+      sku: 'SKU',
+      item: '品目',
+      trend: 'トレンド',
+      gap: '不足数',
+      quantity: '数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      supplier: '仕入先',
+      leadTime: 'リードタイム'
+    },
+    trend: {
+      increasing: '増加',
+      stable: '安定',
+      decreasing: '減少'
     }
   },
 
@@ -229,7 +288,8 @@ export default {
     sensors: 'センサー',
     actuators: 'アクチュエータ',
     controllers: 'コントローラー',
-    powerSupplies: '電源'
+    powerSupplies: '電源',
+    mechanicalParts: '機械部品'
   },
 
   // Spending Categories
@@ -302,6 +362,68 @@ export default {
     dueDate: '期限',
     addTask: 'タスクを追加',
     noTasks: 'タスクがありません。上記からタスクを追加してください！'
+  },
+
+  // レポート
+  reports: {
+    title: 'パフォーマンスレポート',
+    subtitle: '四半期ごとの業績指標と月次トレンドを表示します',
+    loading: 'レポートを読み込み中...',
+    loadFailed: 'レポートの読み込みに失敗しました',
+    quarterlyPerformance: '四半期パフォーマンス',
+    quarter: '四半期',
+    totalOrders: '総注文数',
+    totalRevenue: '総売上',
+    avgOrderValue: '平均注文額',
+    fulfillmentRate: '充足率',
+    monthlyRevenueTrend: '月次売上トレンド',
+    monthOverMonth: '前月比分析',
+    month: '月',
+    orders: '注文',
+    revenue: '売上',
+    change: '増減',
+    growthRate: '成長率',
+    totalRevenueYtd: '総売上（年初来）',
+    avgMonthlyRevenue: '月平均売上',
+    totalOrdersYtd: '総注文数（年初来）',
+    bestQuarter: '最高業績の四半期',
+    // monthShort values already include the 月 suffix in Japanese
+    monthLabel: '{year}年{month}',
+    monthShort: {
+      1: '1月', 2: '2月', 3: '3月', 4: '4月', 5: '5月', 6: '6月',
+      7: '7月', 8: '8月', 9: '9月', 10: '10月', 11: '11月', 12: '12月'
+    }
+  },
+
+  // 発注書モーダル
+  purchaseOrder: {
+    createTitle: '発注書を作成',
+    viewTitle: '発注書',
+    item: '品目',
+    orderId: '注文',
+    shortage: '不足数',
+    units: '個',
+    supplierName: '仕入先名',
+    quantity: '数量',
+    unitCost: '単価（USD）',
+    expectedDelivery: '納品予定日',
+    notes: '備考（任意）',
+    total: '合計',
+    submit: '発注書を作成',
+    submitting: '作成中...',
+    poNumber: '発注書番号',
+    status: 'ステータス',
+    createdDate: '作成日',
+    noNotes: 'なし',
+    loading: '発注書を読み込み中...',
+    loadFailed: '発注書を読み込めませんでした。',
+    createFailed: '発注書の作成に失敗しました。',
+    errors: {
+      supplierRequired: '仕入先名は必須です。',
+      quantityInvalid: '数量は0より大きくしてください。',
+      unitCostInvalid: '単価は0以上にしてください。',
+      dateRequired: '納品予定日は必須です。'
+    }
   },
 
   // Language

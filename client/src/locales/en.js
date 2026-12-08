@@ -6,6 +6,8 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
+    reports: 'Reports',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -55,7 +57,10 @@ export default {
       daysDelayed: 'Days Delayed',
       priority: 'Priority',
       unitsShort: 'units short',
-      days: 'days'
+      day: 'day',
+      days: 'days',
+      createPO: 'Create PO',
+      viewPO: 'View PO'
     },
     topProducts: {
       title: 'Top Products by Revenue',
@@ -106,6 +111,23 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders have been submitted yet.',
+      loadFailed: 'Failed to load submitted orders.',
+      orderId: 'Order ID',
+      items: 'Items',
+      orderDate: 'Order Date',
+      leadTime: 'Lead Time',
+      expectedDelivery: 'Expected Delivery',
+      total: 'Total',
+      supplier: 'Supplier',
+      unitCost: 'Unit Cost',
+      lineLeadTime: 'Lead time'
+    },
+    // Singular/plural variants; callers pick by count (1 -> leadTimeDay)
+    leadTimeDay: '{days} day',
+    leadTimeDays: '{days} days',
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -126,6 +148,44 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Recommended purchases based on forecasted demand, within your budget',
+    budget: 'Budget',
+    selectedTotal: 'Selected Total',
+    remaining: 'Remaining Budget',
+    budgetSlider: 'Restocking budget',
+    loadFailed: 'Failed to load restocking data.',
+    empty: 'No items can be restocked with this budget, or no items have a demand gap.',
+    placeOrder: 'Place Order',
+    submitting: 'Submitting...',
+    overBudget: 'Selected items exceed the budget. Reduce quantities or raise the budget.',
+    orderSuccess: 'Order {id} submitted. Lead time: {days} days, expected delivery {date}.',
+    // Singular variant used when lead time is exactly 1 day
+    orderSuccessOneDay: 'Order {id} submitted. Lead time: {days} day, expected delivery {date}.',
+    orderFailed: 'Failed to place order.',
+    viewOrders: 'View submitted orders',
+    selectedCount: '{count} selected',
+    table: {
+      select: 'Select',
+      sku: 'SKU',
+      item: 'Item',
+      trend: 'Trend',
+      gap: 'Gap',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      supplier: 'Supplier',
+      leadTime: 'Lead Time'
+    },
+    trend: {
+      increasing: 'Increasing',
+      stable: 'Stable',
+      decreasing: 'Decreasing'
     }
   },
 
@@ -229,7 +289,8 @@ export default {
     sensors: 'Sensors',
     actuators: 'Actuators',
     controllers: 'Controllers',
-    powerSupplies: 'Power Supplies'
+    powerSupplies: 'Power Supplies',
+    mechanicalParts: 'Mechanical Parts'
   },
 
   // Spending Categories
@@ -302,6 +363,68 @@ export default {
     dueDate: 'Due Date',
     addTask: 'Add Task',
     noTasks: 'No tasks yet. Add your first task above!'
+  },
+
+  // Reports
+  reports: {
+    title: 'Performance Reports',
+    subtitle: 'View quarterly performance metrics and monthly trends',
+    loading: 'Loading reports...',
+    loadFailed: 'Failed to load reports',
+    quarterlyPerformance: 'Quarterly Performance',
+    quarter: 'Quarter',
+    totalOrders: 'Total Orders',
+    totalRevenue: 'Total Revenue',
+    avgOrderValue: 'Avg Order Value',
+    fulfillmentRate: 'Fulfillment Rate',
+    monthlyRevenueTrend: 'Monthly Revenue Trend',
+    monthOverMonth: 'Month-over-Month Analysis',
+    month: 'Month',
+    orders: 'Orders',
+    revenue: 'Revenue',
+    change: 'Change',
+    growthRate: 'Growth Rate',
+    totalRevenueYtd: 'Total Revenue (YTD)',
+    avgMonthlyRevenue: 'Avg Monthly Revenue',
+    totalOrdersYtd: 'Total Orders (YTD)',
+    bestQuarter: 'Best Performing Quarter',
+    // Short month label; {month} is the abbreviated month name, {year} the 4-digit year
+    monthLabel: '{month} {year}',
+    monthShort: {
+      1: 'Jan', 2: 'Feb', 3: 'Mar', 4: 'Apr', 5: 'May', 6: 'Jun',
+      7: 'Jul', 8: 'Aug', 9: 'Sep', 10: 'Oct', 11: 'Nov', 12: 'Dec'
+    }
+  },
+
+  // Purchase Order Modal
+  purchaseOrder: {
+    createTitle: 'Create Purchase Order',
+    viewTitle: 'Purchase Order',
+    item: 'Item',
+    orderId: 'Order',
+    shortage: 'Shortage',
+    units: 'units',
+    supplierName: 'Supplier Name',
+    quantity: 'Quantity',
+    unitCost: 'Unit Cost (USD)',
+    expectedDelivery: 'Expected Delivery Date',
+    notes: 'Notes (optional)',
+    total: 'Total',
+    submit: 'Create Purchase Order',
+    submitting: 'Creating...',
+    poNumber: 'PO Number',
+    status: 'Status',
+    createdDate: 'Created',
+    noNotes: 'None',
+    loading: 'Loading purchase order...',
+    loadFailed: 'Could not load the purchase order.',
+    createFailed: 'Failed to create the purchase order.',
+    errors: {
+      supplierRequired: 'Supplier name is required.',
+      quantityInvalid: 'Quantity must be greater than 0.',
+      unitCostInvalid: 'Unit cost must be 0 or more.',
+      dateRequired: 'Expected delivery date is required.'
+    }
   },
 
   // Language

@@ -200,7 +200,7 @@
                   </td>
                   <td @click="showBacklogDetail(item)" style="cursor: pointer;">
                     <span :style="{ color: item.days_delayed > 7 ? '#ef4444' : '#f59e0b', fontWeight: 600 }">
-                      {{ item.days_delayed }} {{ t('dashboard.inventoryShortages.days') }}
+                      {{ item.days_delayed }} {{ item.days_delayed === 1 ? t('dashboard.inventoryShortages.day') : t('dashboard.inventoryShortages.days') }}
                     </span>
                   </td>
                   <td @click="showBacklogDetail(item)" style="cursor: pointer;">
@@ -214,14 +214,14 @@
                       @click.stop="openPOModal(item)"
                       class="po-button create"
                     >
-                      Create PO
+                      {{ t('dashboard.inventoryShortages.createPO') }}
                     </button>
                     <button
                       v-else
                       @click.stop="viewPO(item)"
                       class="po-button view"
                     >
-                      View PO
+                      {{ t('dashboard.inventoryShortages.viewPO') }}
                     </button>
                   </td>
                 </tr>
@@ -304,12 +304,14 @@ import { useI18n } from '../composables/useI18n'
 import { formatCurrency } from '../utils/currency'
 import ProductDetailModal from '../components/ProductDetailModal.vue'
 import BacklogDetailModal from '../components/BacklogDetailModal.vue'
+import PurchaseOrderModal from '../components/PurchaseOrderModal.vue'
 
 export default {
   name: 'Dashboard',
   components: {
     ProductDetailModal,
     BacklogDetailModal,
+    PurchaseOrderModal
   },
   setup() {
     const { t, currentCurrency, translateProductName, translateWarehouse } = useI18n()
@@ -337,8 +339,21 @@ export default {
       getCurrentFilters
     } = useFilters()
 
-    const ordersData = ref({ fulfilled: 187, goal: 200 })
-    const fillRate = ref(96.8)
+    // Orders Fulfilled KPI: derived from the (filtered) orders. The goal of 200 is a fixed target,
+    // not derived from data.
+    const ordersData = computed(() => ({
+      fulfilled: allOrders.value.filter(o => o.status === 'Delivered').length,
+      goal: 200
+    }))
+
+    // Fill rate = share of orders that are not Backordered, 1 decimal.
+    // Returns a Number (the template calls arithmetic on it); 0 when there are no orders to avoid NaN.
+    const fillRate = computed(() => {
+      const total = allOrders.value.length
+      if (total === 0) return 0
+      const backordered = allOrders.value.filter(o => o.status === 'Backordered').length
+      return Math.round(((total - backordered) / total) * 1000) / 10
+    })
 
     const revenueGoal = computed(() => {
       // $800K per month, so if looking at all months (12 months), goal is 12 * 800K = 9.6M
@@ -607,7 +622,8 @@ export default {
         'Sensors': t('categories.sensors'),
         'Actuators': t('categories.actuators'),
         'Controllers': t('categories.controllers'),
-        'Power Supplies': t('categories.powerSupplies')
+        'Power Supplies': t('categories.powerSupplies'),
+        'Mechanical Parts': t('categories.mechanicalParts')
       }
       return categoryMap[category] || category
     }

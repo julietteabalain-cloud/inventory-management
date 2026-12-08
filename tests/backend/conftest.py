@@ -21,6 +21,26 @@ def client():
         yield test_client
 
 
+@pytest.fixture(autouse=True)
+def reset_in_memory_state():
+    """Reset mutable in-memory state so tests don't see each other's data.
+
+    Restocking orders, purchase orders and tasks live in module-level lists in
+    main.py (no database), so state would otherwise leak between tests.
+    """
+    import main
+
+    def reset():
+        main.restocking_orders.clear()
+        main.tasks.clear()
+        main.next_task_id = 1001
+        main.purchase_orders.clear()
+
+    reset()
+    yield
+    reset()
+
+
 @pytest.fixture
 def sample_inventory_item():
     """Sample inventory item for testing."""
