@@ -38,7 +38,7 @@
       </div>
 
       <div v-if="successOrder" class="success-message" role="status">
-        {{ t('restocking.orderSuccess', {
+        {{ t(successOrder.lead_time_days === 1 ? 'restocking.orderSuccessOneDay' : 'restocking.orderSuccess', {
           id: successOrder.id,
           days: successOrder.lead_time_days,
           date: formatDate(successOrder.expected_delivery)
@@ -96,7 +96,7 @@
                   <td>{{ money(line.unit_cost, 2) }}</td>
                   <td>{{ money(line.quantity * line.unit_cost, 2) }}</td>
                   <td>{{ line.supplier_name }}</td>
-                  <td>{{ t('orders.leadTimeDays', { days: line.lead_time_days }) }}</td>
+                  <td>{{ t(line.lead_time_days === 1 ? 'orders.leadTimeDay' : 'orders.leadTimeDays', { days: line.lead_time_days }) }}</td>
                 </tr>
               </tbody>
             </table>

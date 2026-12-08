@@ -60,13 +60,13 @@
                         <span class="item-name">{{ translateProductName(item.item_name) }}</span>
                         <span class="item-meta">{{ t('orders.quantity') }}: {{ item.quantity }} @ {{ formatMoney(item.unit_cost, 2) }}</span>
                         <span class="item-meta">{{ t('orders.submittedOrders.supplier') }}: {{ item.supplier_name }}</span>
-                        <span class="item-meta">{{ t('orders.submittedOrders.lineLeadTime') }}: {{ t('orders.leadTimeDays', { days: item.lead_time_days }) }}</span>
+                        <span class="item-meta">{{ t('orders.submittedOrders.lineLeadTime') }}: {{ t(item.lead_time_days === 1 ? 'orders.leadTimeDay' : 'orders.leadTimeDays', { days: item.lead_time_days }) }}</span>
                       </div>
                     </div>
                   </details>
                 </td>
                 <td class="col-date">{{ formatDate(order.order_date) }}</td>
-                <td class="col-date">{{ t('orders.leadTimeDays', { days: order.lead_time_days }) }}</td>
+                <td class="col-date">{{ t(order.lead_time_days === 1 ? 'orders.leadTimeDay' : 'orders.leadTimeDays', { days: order.lead_time_days }) }}</td>
                 <td class="col-date">{{ formatDate(order.expected_delivery) }}</td>
                 <td class="col-value"><strong>{{ formatMoney(order.total_value, 2) }}</strong></td>
               </tr>
