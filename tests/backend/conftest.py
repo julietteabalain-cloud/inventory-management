@@ -22,16 +22,23 @@ def client():
 
 
 @pytest.fixture(autouse=True)
-def reset_restocking_orders():
-    """Clear submitted restocking orders so tests don't see each other's orders.
+def reset_in_memory_state():
+    """Reset mutable in-memory state so tests don't see each other's data.
 
-    Orders live in a module-level list in main.py (no database), so state would
-    otherwise leak between tests.
+    Restocking orders, purchase orders and tasks live in module-level lists in
+    main.py (no database), so state would otherwise leak between tests.
     """
     import main
-    main.restocking_orders.clear()
+
+    def reset():
+        main.restocking_orders.clear()
+        main.tasks.clear()
+        main.next_task_id = 1001
+        main.purchase_orders.clear()
+
+    reset()
     yield
-    main.restocking_orders.clear()
+    reset()
 
 
 @pytest.fixture
